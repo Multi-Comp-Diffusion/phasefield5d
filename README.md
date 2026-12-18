@@ -1,8 +1,8 @@
 # phasefield5d
 
-**Multi-component Cahn–Hilliard phase-field simulation for spinodal decomposition in High Entropy Alloys.**
+**Multi-component Cahn-Hilliard phase-field simulation for studying spinodal decomposition**
 
-Designed for 4+1 component alloy systems (4 independent composition fields + 1 dependent component). The default system is Fe–Mn–Ni–Co–Cu; arbitrary HEA compositions are supported through the built-in materials library.
+Designed for 4+1 component alloy systems (4 independent composition fields + 1 dependent component). The default system is Fe–Mn–Ni–Co–Cu; arbitrary multi-component compositions such as for high-entropy alloys (HEAs) are supported through the built-in materials library.
 
 ---
 
@@ -365,12 +365,12 @@ and the accompanying paper (once published):
 
 ```bibtex
 @software{phasefield5d,
-  author       = {Marschall, Niklas},
+  author       = {Marschall, Niklas and Darvishi Kamachali, Reza},
   title        = {{phasefield5d}: Multi-component {Cahn--Hilliard} phase-field
                   simulation for spinodal decomposition in high-entropy alloys},
   date         = {2026-05-22},
   version      = {0.1.0},
-  url          = {https://github.com/nmmatters/phasefield5d},
+  url          = {https://github.com/Multi-Comp-Diffusion/phasefield5d},
   note         = {MIT Licence}
 }
 ```
